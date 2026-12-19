@@ -43,7 +43,10 @@ def model_info():
 
 
 # 6. POST sentiment prediction
-@app.post("/predict")
+@app.post("/predict",
+    summary="Predict text sentiment",
+    description="Analyze text and return its sentiment and confidence score."
+)
 def predict(request: PredictionRequest):
 
     result = classifier(request.text)[0]
