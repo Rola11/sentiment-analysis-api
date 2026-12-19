@@ -41,7 +41,6 @@ def model_info():
     }
 
 
-
 # 6. POST sentiment prediction
 @app.post("/predict")
 def predict(request: PredictionRequest):
