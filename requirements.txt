@@ -4,3 +4,4 @@ uvicorn[standard]
 transformers
 huggingface_hub
 safetensors
+
