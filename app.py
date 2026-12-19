@@ -26,8 +26,11 @@ classifier = pipeline(
 
 # 4. Request schema
 class PredictionRequest(BaseModel):
-    text: str = Field(..., min_length=1)
-    
+     text: str = Field(
+        ...,
+        min_length=1,
+        description="Text to analyze for sentiment"
+    )
 
 # 5. GET model information
 @app.get("/model_info")
